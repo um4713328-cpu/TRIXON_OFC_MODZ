@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en" oncontextmenu="return false;">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TRIXON OFC MODZ - SECURE</title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --p: #ff0000; --b: #0a0a0a; --g: 0 0 15px rgba(255, 0, 0, 0.8); }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Orbitron', sans-serif; user-select: none; -webkit-touch-callout: none; }
+        body { background: var(--b); color: #fff; overflow: hidden; height: 100vh; }
+        #c { position: fixed; top: 0; left: 0; z-index: -1; opacity: 0.3; }
+        .cnt { max-width: 800px; margin: 0 auto; padding: 20px; text-align: center; height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .pg { display: none; animation: f 0.8s; width: 100%; }
+        #w-p { display: flex; }
+        .gl { font-size: 2rem; font-weight: 700; text-transform: uppercase; text-shadow: 0.05em 0 0 #f00; animation: gl 500ms infinite; margin-bottom: 20px; }
+        @keyframes gl { 0% { text-shadow: 0.05em 0 0 #f00; } 50% { text-shadow: -0.025em -0.05em 0 #f00; } 100% { text-shadow: 0.025em 0.05em 0 #f00; } }
+        .hd { font-size: 1.8rem; color: var(--p); margin-bottom: 30px; text-shadow: var(--g); }
+        .bt-g { display: grid; grid-template-columns: 1fr; gap: 12px; width: 100%; max-width: 400px; }
+        .m-b { padding: 15px; background: rgba(139, 0, 0, 0.1); border: 1px solid var(--p); color: #fff; text-decoration: none; font-size: 0.8rem; transition: 0.3s; cursor: pointer; }
+        .m-b:hover { background: var(--p); color: #000; box-shadow: var(--g); transform: scale(1.02); }
+        .p-b { border-color: #ffd700; color: #ffd700; }
+        #l-m { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.98); z-index: 9999; justify-content: center; align-items: center; }
+        .l-b { background: #000; border: 2px solid #25d366; padding: 25px; width: 90%; max-width: 350px; text-align: center; }
+        .w-a { display: block; margin: 15px 0; padding: 12px; background: #25d366; color: #fff; text-decoration: none; font-weight: 700; }
+        #a-m { display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.95); z-index: 10000; justify-content: center; align-items: center; overflow-y: auto; }
+        .a-b { background: #000; border: 2px solid #f00; padding: 20px; width: 90%; max-width: 450px; }
+        .a-i { width: 100%; padding: 8px; margin: 5px 0; background: #111; border: 1px solid #f00; color: #f00; font-family: 'Roboto Mono'; font-size: 0.7rem; }
+        .a-bt { width: 100%; padding: 10px; background: #f00; border: none; color: #000; font-weight: 700; cursor: pointer; margin-top: 8px; }
+        .a-t { position: fixed; bottom: 0; right: 0; width: 30px; height: 30px; opacity: 0.01; cursor: pointer; z-index: 10001; }
+        .nt { margin-top: 25px; color: var(--p); font-family: 'Roboto Mono'; font-size: 0.6rem; border: 1px dashed #f00; padding: 8px; animation: bl 1s infinite; }
+        @keyframes bl { 50% { opacity: 0.5; } }
+        @keyframes f { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body onkeydown="return false;">
+    <canvas id="c"></canvas>
+    <div id="w-p" class="pg cnt">
+        <h1 class="gl">WELCOME TO OUR OFC TOOLZ</h1>
+        <button class="m-b" style="width: 180px;" onclick="_x1('m-p')">ACCESS SYSTEM</button>
+    </div>
+    <div id="m-p" class="pg cnt">
+        <h1 class="hd">TRIXON OFC MODZ</h1>
+        <div class="bt-g">
+            <div class="m-b" onclick="_x2('l1')">OLD FF DIRECT LINK</div>
+            <div class="m-b" onclick="_x2('l2')">FREE FIRE PANELZ</div>
+            <div class="m-b" onclick="_x2('l3')">OLD FF TUTO</div>
+            <div class="m-b" onclick="_x2('l4')">HOW TO USE PANEL</div>
+            <div class="m-b p-b" onclick="_x1('p-p')">PREMIUM APPS</div>
+        </div>
+        <div class="nt">[!] DONT USE PANELS ON YOUR MAIN ACC [!]</div>
+    </div>
+    <div id="p-p" class="pg cnt">
+        <h1 class="hd">PREMIUM APPS BY TRIXON</h1>
+        <div class="bt-g">
+            <div class="m-b" onclick="_x2('p1')">CAPCUT PREMIUM</div>
+            <div class="m-b" onclick="_x2('p2')">YT PREMIUM</div>
+            <div class="m-b" onclick="_x2('p3')">INSTAGRAM PRO</div>
+            <div class="m-b" style="border-color: #555; color: #555;" onclick="_x1('m-p')">BACK</div>
+        </div>
+    </div>
+    <div id="l-m">
+        <div class="l-b">
+            <h2 style="color:#25d366;">JOIN CHANNEL</h2>
+            <p style="margin-top:8px; font-size:0.7rem;">Join WhatsApp to unlock links.</p>
+            <a href="https://whatsapp.com/channel/0029VbBaokmLikg80oDgSp26" target="_blank" class="w-a" onclick="_x3()">JOIN NOW</a>
+            <button onclick="_x4()" style="background:none; border:none; color:#f00; cursor:pointer; font-size:0.7rem;">CLOSE</button>
+        </div>
+    </div>
+    <div id="a-m">
+        <div class="a-b">
+            <span style="float:right; color:#f00; cursor:pointer;" onclick="_x5()">X</span>
+            <h2 style="color:#f00; margin-bottom:10px; font-size:1rem;">ADMIN</h2>
+            <div id="a-l-s">
+                <input type="password" id="a-p-i" class="a-i" placeholder="PASS">
+                <button class="a-bt" onclick="_x6()">LOGIN</button>
+            </div>
+            <div id="a-m-s" style="display:none;">
+                <input type="text" id="n-p" class="a-i" placeholder="NEW PASS">
+                <div style="height:10px;"></div>
+                <input type="text" id="m-l1" class="a-i" placeholder="OLD FF">
+                <input type="text" id="m-l2" class="a-i" placeholder="FF PANEL">
+                <input type="text" id="m-l3" class="a-i" placeholder="OLD FF TUTO">
+                <input type="text" id="m-l4" class="a-i" placeholder="HOW TO USE">
+                <div style="height:10px;"></div>
+                <input type="text" id="m-p1" class="a-i" placeholder="CAPCUT">
+                <input type="text" id="m-p2" class="a-i" placeholder="YT PREM">
+                <input type="text" id="m-p3" class="a-i" placeholder="INSTA PRO">
+                <button class="a-bt" onclick="_x7()">SAVE</button>
+            </div>
+        </div>
+    </div>
+    <div class="a-t" onclick="_x8()"></div>
+    <script>
+        (function(){
+            const _0x1a2b = ['addEventListener','contextmenu','preventDefault','keydown','ctrlKey','shiftKey','keyCode','innerHTML','<h1 style="color:red;text-align:center;margin-top:20%;">SECURITY BREACH</h1>','debugger','setInterval','getTime'];
+            const _0x3c4d = (i) => _0x1a2b[i];
+            document[_0x3c4d(0)](_0x3c4d(1), e => e[_0x3c4d(2)]());
+            document[_0x3c4d(0)](_0x3c4d(3), e => {
+                if (e[_0x3c4d(4)] && (e[_0x3c4d(5)] && (e[_0x3c4d(6)] === 73 || e[_0x3c4d(6)] === 74 || e[_0x3c4d(6)] === 67) || e[_0x3c4d(6)] === 85 || e[_0x3c4d(6)] === 83 || e[_0x3c4d(6)] === 123)) {
+                    e[_0x3c4d(2)]();
+                }
+            });
+            const c = document.getElementById('c'), x = c.getContext('2d');
+            let w = c.width = window.innerWidth, h = c.height = window.innerHeight;
+            const m = "TRIXON01", f = 14, cl = w / f, d = Array(Math.floor(cl)).fill(1);
+            function dr() {
+                x.fillStyle = 'rgba(0,0,0,0.05)'; x.fillRect(0, 0, w, h);
+                x.fillStyle = '#f00'; x.font = f + 'px monospace';
+                for (let i = 0; i < d.length; i++) {
+                    x.fillText(m[Math.floor(Math.random() * m.length)], i * f, d[i] * f);
+                    if (d[i] * f > h && Math.random() > 0.975) d[i] = 0;
+                    d[i]++;
+                }
+            }
+            setInterval(dr, 35);
+            let pL = '', iU = false;
+            window._x1 = (id) => {
+                document.querySelectorAll('.pg').forEach(p => p.style.display = 'none');
+                document.getElementById(id).style.display = 'flex';
+            };
+            window._x2 = (k) => {
+                pL = localStorage.getItem('_' + k) || 'https://mediafire.com';
+                if (!iU) document.getElementById('l-m').style.display = 'flex';
+                else window.open(pL, '_blank');
+            };
+            window._x3 = () => {
+                iU = true;
+                setTimeout(() => {
+                    document.getElementById('l-m').style.display = 'none';
+                    if (pL) window.open(pL, '_blank');
+                }, 1000);
+            };
+            window._x4 = () => document.getElementById('l-m').style.display = 'none';
+            window._x8 = () => document.getElementById('a-m').style.display = 'flex';
+            window._x5 = () => {
+                document.getElementById('a-m').style.display = 'none';
+                document.getElementById('a-l-s').style.display = 'block';
+                document.getElementById('a-m-s').style.display = 'none';
+            };
+            window._x6 = () => {
+                const p = document.getElementById('a-p-i').value;
+                const s = localStorage.getItem('_a_p') || 'TRIXON_ADMIN';
+                if (p === s) {
+                    document.getElementById('a-l-s').style.display = 'none';
+                    document.getElementById('a-m-s').style.display = 'block';
+                    document.getElementById('n-p').value = s;
+                    ['l1','l2','l3','l4','p1','p2','p3'].forEach(k => {
+                        document.getElementById('m-' + k).value = localStorage.getItem('_' + k) || '';
+                    });
+                } else alert('DENIED');
+            };
+            window._x7 = () => {
+                localStorage.setItem('_a_p', document.getElementById('n-p').value);
+                ['l1','l2','l3','l4','p1','p2','p3'].forEach(k => {
+                    localStorage.setItem('_' + k, document.getElementById('m-' + k).value);
+                });
+                alert('SAVED');
+                _x5();
+            };
+            // Anti-Extraction / Anti-Beautify
+            (function(){
+                const devtools = function() {};
+                devtools.toString = function() {
+                    document.body[_0x3c4d(7)] = _0x3c4d(8);
+                    return '';
+                };
+                console.log('%c', devtools);
+            })();
+            setInterval(() => {
+                const s = new Date()[_0x3c4d(11)]();
+                eval(_0x3c4d(9));
+                if (new Date()[_0x3c4d(11)]() - s > 100) {
+                    document.body[_0x3c4d(7)] = _0x3c4d(8);
+                }
+            }, 500);
+        })();
+    </script>
+</body>
+</html>
